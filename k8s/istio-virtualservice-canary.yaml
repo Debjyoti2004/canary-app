@@ -1,0 +1,19 @@
+apiVersion: networking.istio.io/v1beta1
+kind: VirtualService
+metadata:
+  name: canary-app-virtual-service # Updating the existing service
+spec:
+  hosts:
+  - "*"
+  gateways:
+  - canary-app-gateway
+  http:
+  - route:
+    - destination:
+        host: canary-app-service
+        subset: v1
+      weight: 80 
+    - destination:
+        host: canary-app-service
+        subset: v2
+      weight: 20 

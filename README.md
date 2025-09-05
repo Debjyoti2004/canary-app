@@ -19,3 +19,9 @@ To safely release new versions of our application by first routing a small perce
 * **Service Mesh**: Istio
 * **Containerization**: Docker
 * **Monitoring**: Kiali
+---
+
+1. Project 1 : https://github.com/Debjyoti2004/CI-CD-Pipeline-with-GitHub-Actions-Docker?tab=readme-ov-file
+2. project 2 : https://github.com/Debjyoti2004/Scalable-Static-Website-with-S3-Cloudflare-GitHub-Actions
+3. project 3 : https://github.com/Debjyoti2004/ArgoCD-on-Kubernetes
+4. project 4 : https://github.com/Debjyoti2004/ArgoCD-on-Kubernetes 
